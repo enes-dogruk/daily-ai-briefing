@@ -612,6 +612,7 @@
  "https://openai.com/index/introducing-gpt-6-cyber": "2026-11-06T12:53:58.532028+00:00",
  "https://openai.com/index/introducing-shirudo": "2026-11-24T15:45:13.240857+00:00",
  "https://openai.com/index/joint-statement-post-quantum-cryptography": "2026-12-03T04:51:03.946713+00:00",
+ "https://openai.com/index/joint-statement-recent-advances-cryptography": "2026-12-06T14:19:14.732109+00:00",
  "https://openai.com/index/kuken": "2026-11-10T13:25:54.892811+00:00",
  "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": "2026-11-18T13:51:30.872640+00:00",
  "https://openai.com/index/legora": "2026-10-29T11:28:15.580752+00:00",
@@ -659,6 +660,7 @@
  "https://towardsdatascience.com/a-more-accurate-ai-video-detector-missed-twice-as-many-audio-fakes/": "2026-12-03T04:51:03.946713+00:00",
  "https://towardsdatascience.com/a-neural-network-learned-to-read-digits-from-pure-noise/": "2026-11-02T13:25:16.008422+00:00",
  "https://towardsdatascience.com/a-practitioners-guide-to-6-agentic-graphrag-patterns/": "2026-11-16T13:33:39.836917+00:00",
+ "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/": "2026-12-06T14:19:14.732109+00:00",
  "https://towardsdatascience.com/a-second-llm-judge-hit-875-precision-but-left-21-of-33-for-humans/": "2026-11-25T15:29:43.268438+00:00",
  "https://towardsdatascience.com/a-session-start-hook-raised-claude-code-skill-firing-from-15-to-62/": "2026-11-11T12:39:55.298385+00:00",
  "https://towardsdatascience.com/a-soft-label-mnist-testbed-for-human-vs-model-confidence/": "2026-11-12T13:42:06.757128+00:00",
@@ -777,6 +779,7 @@
  "https://towardsdatascience.com/who-watches-the-ai/": "2026-10-28T11:16:47.624271+00:00",
  "https://towardsdatascience.com/why-a-tiny-gpt-can-know-two-facts-and-still-not-connect-them/": "2026-11-05T13:06:41.494058+00:00",
  "https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/": "2026-12-05T14:13:33.810548+00:00",
+ "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/": "2026-12-06T14:19:14.732109+00:00",
  "https://towardsdatascience.com/your-agent-works-in-the-demo-now-make-it-survive-monday/": "2026-11-03T12:45:03.494405+00:00",
  "https://towardsdatascience.com/your-agents-tools-can-make-decisions-too/": "2026-10-31T10:52:43.830926+00:00",
  "https://towardsdatascience.com/your-rag-pipeline-is-missing-a-1994-algorithm/": "2026-10-28T11:16:47.624271+00:00",
@@ -1129,5 +1132,7 @@
  "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/": "2026-12-04T05:51:35.697846+00:00",
  "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/": "2026-12-05T14:13:33.810548+00:00",
  "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/": "2026-12-05T14:13:33.810548+00:00",
- "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/": "2026-12-05T14:13:33.810548+00:00"
+ "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/": "2026-12-05T14:13:33.810548+00:00",
+ "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/": "2026-12-06T14:19:14.732109+00:00",
+ "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/": "2026-12-06T14:19:14.732109+00:00"
 }
